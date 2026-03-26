@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "vetor_matriz 1/1.0.0": {
+        "runtime": {
+          "vetor_matriz 1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "vetor_matriz 1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
