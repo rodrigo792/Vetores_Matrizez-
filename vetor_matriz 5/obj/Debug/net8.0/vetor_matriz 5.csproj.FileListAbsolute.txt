@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\vetor_matriz 5\bin\Debug\net8.0\vetor_matriz 5.exe
+C:\Users\User\source\repos\vetor_matriz 5\bin\Debug\net8.0\vetor_matriz 5.deps.json
+C:\Users\User\source\repos\vetor_matriz 5\bin\Debug\net8.0\vetor_matriz 5.runtimeconfig.json
+C:\Users\User\source\repos\vetor_matriz 5\bin\Debug\net8.0\vetor_matriz 5.dll
+C:\Users\User\source\repos\vetor_matriz 5\bin\Debug\net8.0\vetor_matriz 5.pdb
+C:\Users\User\source\repos\vetor_matriz 5\obj\Debug\net8.0\vetor_matriz 5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\vetor_matriz 5\obj\Debug\net8.0\vetor_matriz 5.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\vetor_matriz 5\obj\Debug\net8.0\vetor_matriz 5.AssemblyInfo.cs
+C:\Users\User\source\repos\vetor_matriz 5\obj\Debug\net8.0\vetor_matriz 5.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\vetor_matriz 5\obj\Debug\net8.0\vetor_matriz 5.dll
+C:\Users\User\source\repos\vetor_matriz 5\obj\Debug\net8.0\refint\vetor_matriz 5.dll
+C:\Users\User\source\repos\vetor_matriz 5\obj\Debug\net8.0\vetor_matriz 5.pdb
+C:\Users\User\source\repos\vetor_matriz 5\obj\Debug\net8.0\vetor_matriz 5.genruntimeconfig.cache
+C:\Users\User\source\repos\vetor_matriz 5\obj\Debug\net8.0\ref\vetor_matriz 5.dll
